@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Система Учёта Библиотечного Фонда</h1>
+        <nav>
+            <ul>
+                <li class="active"><a href="index.html">Главная</a></li>
+                <li><a href="items/authors.html">Авторы</a></li>
+                <li><a href="items/books.html">Экземпляры</a></li>
+                <li><a href="items/publishings.html">Издательства</a></li>
+                <li><a href="items/types-of-books.html">Типы</a></li>
+                <li><a href="readers/groups.html">Группы</a></li>
+                <li><a href="readers/readers.html">Читатели</a></li>
+                <li><a href="accounting/issuance.html">Выдача</a></li>
+                <li><a href="accounting/return.html">Возврат</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="logout-button">Выход</a>
+    </header>
+
+    <main>
+        <h2>Обзор состояния фонда</h2>
+        <section class="dashboard">        
+            <!-- Количество книг, взятых читателями -->
+            <div class="card">
+                <h3>Книг на руках</h3>
+                <div class="metric-value">45</div>
+                <p>Всего выдано читателям в текущий момент</p>
+            </div>
+            <!-- Соотношение выданных и доступных экземпляров -->
+            <div class="card">
+                <h3>Фонд в обороте</h3>
+                <div class="metric-value">85%</div>
+                <p>Соотношение выданных и доступных экземпляров</p>
+            </div>
+            <!-- Динамика выдачи -->
+            <div class="card">
+                <h3>Выдано за последние 3 месяца</h3>
+                <div class="metric-value">128</div>
+                <p>Динамика выдачи (Август - Октябрь)</p>
+            </div>
+        </section>
+
+        <!-- Гистограмма: Динамика выдачи за последние три месяца -->
+        <h3>Динамика выдачи за последние три месяца</h3>
+        <div class="chart-container">
+            <div class="bar" style="height: 34%; background-color: #2e8b57;">Август (30)</div>
+            <div class="bar" style="height: 80%; background-color: #008080;">Сентябрь (65)</div>
+            <div class="bar" style="height: 40%; background-color: #4682b4;">Октябрь (33)</div>
+        </div>
+
+        <!-- Недавние операции -->
+        <section style="margin-top: 30px;">
+            <h3>Последние операции</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Операция</th>
+                        <th>Читатель</th>
+                        <th>Книга</th>
+                        <th>Дата</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Возврат</td>
+                        <td>Мона Е. П.</td>
+                        <td>Как поумнеть за день</td>
+                        <td>25.10.2025</td>
+                    </tr>
+                    <tr>
+                        <td>Возврат</td>
+                        <td>Иванов П. С.</td>
+                        <td>Война и мир (1 том)</td>
+                        <td>25.10.2025</td>
+                    </tr>
+                    <tr>
+                        <td>Выдача</td>
+                        <td>Мона Е. П.</td>
+                        <td>Как поумнеть за день</td>
+                        <td>24.10.2025</td>
+                    </tr>
+                    <tr>
+                        <td>Выдача</td>
+                        <td>Сидорова А. В.</td>
+                        <td>Анализ данных. Учебник</td>
+                        <td>24.10.2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Нижнетагильский торгово-экономический колледж</p>
+    </footer>
+</body>
+</html>

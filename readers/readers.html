@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Читатели</title>
+    <link rel="stylesheet" href="../style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Система Учёта Библиотечного Фонда</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="../items/authors.html">Авторы</a></li>
+                <li><a href="../items/books.html">Экземпляры</a></li>
+                <li><a href="../items/publishings.html">Издательства</a></li>
+                <li><a href="../items/types-of-books.html">Типы</a></li>
+                <li><a href="groups.html">Группы</a></li>
+                <li class="active"><a href="readers.html">Читатели</a></li>
+                <li><a href="../accounting/issuance.html">Выдача</a></li>
+                <li><a href="../accounting/return.html">Возврат</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="logout-button">Выход</a>
+    </header>
+
+    <main>
+        <h2>Список читателей</h2>
+        <div class="controls-panel">
+            <!-- Форма поиска -->
+            <form>
+                <input type="text" placeholder="Введите ФИО или № билета..." style="width: 300px;">
+                <button type="submit" class="button-primary" style="margin-top: 0;">Найти</button>
+            </form>
+            <!-- Кнопка добавления -->
+            <a href="#" class="button" style="margin-top: 0;">Зарегистрировать нового читателя</a>
+        </div>
+        
+        <!-- Cписок читателей -->
+        <table>
+            <thead>
+                <tr>
+                    <th>№ Билета</th>
+                    <th>ФИО читателя</th>
+                    <th>Группа</th>
+                    <th>Телефон</th>
+                    <th>Email</th>
+                    <th>Дата регистрации</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>R00123</td>
+                    <td>Мона Елизавета Петровна</td>
+                    <td>Студенты 1 курс</td>
+                    <td>+7 (901) 123-45-67</td>
+                    <td>mona.ep@mail.ru</td>
+                    <td>15.09.2024</td>
+                    <td>
+                        <a href="#?id=R00123" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>R00124</td>
+                    <td>Иванов Петр Сергеевич</td>
+                    <td>А-23.1</td>
+                    <td>+7 (902) 234-56-78</td>
+                    <td>ivanov.ps@example.com</td>
+                    <td>16.09.2024</td>
+                    <td>
+                        <a href="#?id=R00124" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>R00005</td>
+                    <td>Сидорова Анна Владимировна</td>
+                    <td>Преподаватели</td>
+                    <td>+7 (903) 345-67-89</td>
+                    <td>sidorova.av@college.ru</td>
+                    <td>01.08.2024</td>
+                    <td>
+                        <a href="#?id=R00005" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>R00130</td>
+                    <td>Петров Владимир Николаевич</td>
+                    <td>Студенты 1 курс</td>
+                    <td>+7 (904) 456-78-90</td>
+                    <td>petrov.vn@gmail.com</td>
+                    <td>20.09.2024</td>
+                    <td>
+                        <a href="#?id=R00130" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Нижнетагильский торгово-экономический колледж</p>
+    </footer>
+</body>
+</html>

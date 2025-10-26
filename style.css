@@ -1,0 +1,239 @@
+/* Основные стили */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F4F7F9;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #1A4F78;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+    flex-grow: 1;
+    text-align: center;
+}
+nav {
+    flex-grow: 2;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    justify-content: center;
+}
+nav ul li {
+    margin: 0 10px;
+}
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: #FFD700;
+}
+nav ul li.active a {
+    color: #FFD700;
+    font-weight: bold;
+    border-bottom: 2px solid #FFD700;
+}
+.logout-button {
+    background: none;
+    border: 1px solid #FF4D4D;
+    color: #FF4D4D;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: background-color 0.3s, color 0.3s;
+}
+.logout-button:hover {
+    background-color: #FF4D4D;
+    color: #FFFFFF;
+}
+
+main {
+    flex-grow: 1;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+}
+main h2 {
+    color: #1A4F78;
+    border-bottom: 2px solid #E0E0E0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Таблица */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #EEEEEE;
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #F0F8FF;
+    color: #333333;
+}
+tbody tr:nth-child(odd) {
+    background-color: #F9F9F9;
+}
+
+/* Кнопки */
+button, .button {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1em;
+    margin-top: 15px;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+button:hover, .button:hover { 
+    background-color: #4cae4c; 
+}
+button.delete-btn { 
+    background-color: #f8605a;
+    margin-top: 0;
+    padding: 5px 10px;
+}
+button.delete-btn:hover {
+    background-color: #d9534f;
+}
+.button-primary { 
+    background-color: #3396e2; 
+}
+.button-primary:hover {
+    background-color: #2C87CC;
+}
+.button-secondary { 
+    background-color: #ffd146de; 
+    color: #333333;
+    margin-top: 0;
+    padding: 5px 10px;
+}
+.button-secondary:hover {
+    background-color: #ffc107;
+}
+
+/* Панель управления */
+.controls-panel {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-bottom: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.controls-panel form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.controls-panel input[type="text"] {
+    width: auto; 
+    flex-grow: 0;
+    padding: 8px 10px;
+    font-size: 0.9em;
+}
+
+/* Поля ввода */
+form div {
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input[type="text"], input[type="number"], input[type="date"], select, textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+    background-color: #E3E8ED;
+    color: #555555;
+}
+
+/* Главная страница */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.card {
+    background-color: #F9F9F9;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.10);
+    text-align: center;
+}
+.card h3 {
+    margin-top: 0;
+    color: #1A4F78;
+}
+.metric-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #008080;
+    margin: 10px 0;
+}
+
+/* Стили для гистограмм */
+.chart-container {
+    height: 200px;
+    background-color: #EEEEEE;
+    display: flex;
+    align-items: flex-end;
+    border-radius: 4px;
+    overflow: hidden;
+    padding-top: 10px;
+    justify-content: space-evenly;
+}
+.bar {
+    width: 20%;
+    background-color: #008080;
+    margin: 0;
+    color: white;
+    font-size: 0.8em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

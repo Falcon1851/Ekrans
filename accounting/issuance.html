@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выдача экземпляров</title>
+    <link rel="stylesheet" href="../style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Система Учёта Библиотечного Фонда</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="../items/authors.html">Авторы</a></li>
+                <li><a href="../items/books.html">Экземпляры</a></li>
+                <li><a href="../items/publishings.html">Издательства</a></li>
+                <li><a href="../items/types-of-books.html">Типы</a></li>
+                <li><a href="../readers/groups.html">Группы</a></li>
+                <li><a href="../readers/readers.html">Читатели</a></li>
+                <li class="active"><a href="issuance.html">Выдача</a></li>
+                <li><a href="return.html">Возврат</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="logout-button">Выход</a>
+    </header>
+
+    <main>
+        <h2>Оформление выдачи экземпляра</h2>
+        <form>
+            <!-- Поле для читателя -->
+            <div>
+                <label for="reader-id">Читательский билет / ФИО:</label>
+                <input type="text" id="reader-id" name="reader-id" placeholder="Введите номер билета или ФИО читателя" required>
+                <p style="margin-top: 5px; font-size: 0.9em; color: #5cb85c;">* Найден читатель: Мона Елизавета Петровна (Студенты 1 курс)</p>
+            </div>
+            <!-- Поле для книги -->
+            <div>
+                <label for="book-inventory">Инвентарный номер книги:</label>
+                <input type="text" id="book-inventory" name="book-inventory" placeholder="Введите инвентарный номер экземпляра" required>
+                <p style="margin-top: 5px; font-size: 0.9em; color: #5cb85c;">* Найден экземпляр: "Война и мир (1 том)" (инв. № 1024)</p>
+            </div>
+            <!-- Дата выдачи (По умолчанию - сегодня, день разработки экранов) -->
+            <div>
+                <label for="date-issued">Дата выдачи:</label>
+                <input type="date" id="date-issued" name="date-issued" value="2025-10-25" required style="width: 200px;">
+            </div>
+            <!-- Предполагаемая дата возврата -->
+            <div>
+                <label for="date-due">Предполагаемая дата возврата:</label>
+                <input type="date" id="date-due" name="date-due" value="2025-11-25" required style="width: 200px;">
+                <p style="margin-top: 5px; font-size: 0.8em; color: #888888;">* Стандартный срок выдачи - 30 дней.</p>
+            </div>
+            <button type="submit" class="button-primary">Оформить Выдачу</button>
+        </form>
+
+        <section style="margin-top: 40px;">
+            <h3>История выдач (недавние)</h3>
+            <p>Ниже отображаются все экземпляры, которые находятся на руках у читателей.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID выдачи</th>
+                        <th>Читатель</th>
+                        <th>Книга (инв. №)</th>
+                        <th>Дата выдачи</th>
+                        <th>Срок возврата</th>
+                        <th>Статус</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>I00045</td>
+                        <td>Мона Е. П.</td>
+                        <td>Анализ данных. Учебник (1030)</td>
+                        <td>20.10.2025</td>
+                        <td>20.11.2025</td>
+                        <td style="color: #2e8b57; font-weight: bold;">Активна</td>
+                    </tr>
+                    <tr>
+                        <td>I00044</td>
+                        <td>Петров В. Н.</td>
+                        <td>История России. Том 3 (1055)</td>
+                        <td>24.09.2025</td>
+                        <td>24.10.2025</td>
+                        <td style="color: #d9534f; font-weight: bold;">Просрочена (1 д.)</td>
+                    </tr>
+                    <tr>
+                        <td>I00043</td>
+                        <td>Сидорова А. В.</td>
+                        <td>Основы программирования (1091)</td>
+                        <td>01.10.2025</td>
+                        <td>01.11.2025</td>
+                        <td style="color: #2e8b57; font-weight: bold;">Активна</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Нижнетагильский торгово-экономический колледж</p>
+    </footer>
+</body>
+</html>

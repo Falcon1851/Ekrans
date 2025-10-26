@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экземпляры</title>
+    <link rel="stylesheet" href="../style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Система Учёта Библиотечного Фонда</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="authors.html">Авторы</a></li>
+                <li class="active"><a href="books.html">Экземпляры</a></li>
+                <li><a href="publishings.html">Издательства</a></li>
+                <li><a href="types-of-books.html">Типы</a></li>
+                <li><a href="../readers/groups.html">Группы</a></li>
+                <li><a href="../readers/readers.html">Читатели</a></li>
+                <li><a href="../accounting/issuance.html">Выдача</a></li>
+                <li><a href="../accounting/return.html">Возврат</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="logout-button">Выход</a>
+    </header>
+
+    <main>
+        <h2>Список экземпляров (книг)</h2>
+        <div class="controls-panel">
+            <!-- Форма поиска -->
+            <form>
+                <input type="text" placeholder="Введите название, автора или ISBN..." style="width: 350px;">
+                <button type="submit" class="button-primary" style="margin-top: 0;">Найти</button>
+            </form>
+            <!-- Кнопка добавления -->
+            <a href="#" class="button" style="margin-top: 0;">Добавить новый экземпляр</a>
+        </div>
+        
+        <!-- Cписок экземпляров -->
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Название книги</th>
+                    <th>Автор</th>
+                    <th>Издательство</th>
+                    <th>Год</th>
+                    <th>ISBN</th>
+                    <th>Тип</th>
+                    <th>Доступно (шт.)</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>101</td>
+                    <td>Война и мир. Том 1</td>
+                    <td>Толстой Л. Н.</td>
+                    <td>Эксмо</td>
+                    <td>2020</td>
+                    <td>978-5-04-106571-0</td>
+                    <td>Роман</td>
+                    <td>2/3</td>
+                    <td>
+                        <a href="#?id=101" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>205</td>
+                    <td>Преступление и наказание</td>
+                    <td>Достоевский Ф. М.</td>
+                    <td>АСТ</td>
+                    <td>2019</td>
+                    <td>978-5-17-113576-1</td>
+                    <td>Драма</td>
+                    <td>1/1</td>
+                    <td>
+                        <a href="#?id=205" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>314</td>
+                    <td>Евгений Онегин</td>
+                    <td>Пушкин А. С.</td>
+                    <td>АСТ</td>
+                    <td>2021</td>
+                    <td>978-5-99-222853-2</td>
+                    <td>Стихи</td>
+                    <td>4/5</td>
+                    <td>
+                        <a href="#?id=314" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>400</td>
+                    <td>Как поумнеть за день: Учебник по логике</td>
+                    <td>Леонардо В. И.</td>
+                    <td>Просвещение</td>
+                    <td>2023</td>
+                    <td>978-5-09-082464-9</td>
+                    <td>Учебник</td>
+                    <td>1/2</td>
+                    <td>
+                        <a href="#?id=400" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn" style="margin-top: 10px;">Удалить</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Нижнетагильский торгово-экономический колледж</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Издательства</title>
+    <link rel="stylesheet" href="../style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Система Учёта Библиотечного Фонда</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="authors.html">Авторы</a></li>
+                <li><a href="books.html">Экземпляры</a></li>
+                <li class="active"><a href="publishings.html">Издательства</a></li>
+                <li><a href="types-of-books.html">Типы</a></li>
+                <li><a href="../readers/groups.html">Группы</a></li>
+                <li><a href="../readers/readers.html">Читатели</a></li>
+                <li><a href="../accounting/issuance.html">Выдача</a></li>
+                <li><a href="../accounting/return.html">Возврат</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="logout-button">Выход</a>
+    </header>
+
+    <main>
+        <h2>Список издательств</h2>
+        <div class="controls-panel">
+            <!-- Форма поиска -->
+            <form>
+                <input type="text" placeholder="Введите название издательства..." style="width: 300px;">
+                <button type="submit" class="button-primary" style="margin-top: 0;">Найти</button>
+            </form>
+            <!-- Кнопка добавления -->
+            <a href="#" class="button" style="margin-top: 0;">Добавить новое издательство</a>
+        </div>
+        
+        <!-- Cписок издательств -->
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Название издательства</th>
+                    <th>Город</th>
+                    <th>Год основания</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Эксмо</td>
+                    <td>Москва</td>
+                    <td>1991</td>
+                    <td>
+                        <a href="#?id=1" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>АСТ</td>
+                    <td>Москва</td>
+                    <td>1990</td>
+                    <td>
+                        <a href="#?id=2" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn">Удалить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Просвещение</td>
+                    <td>Москва</td>
+                    <td>1930</td>
+                    <td>
+                        <a href="#?id=3" class="button button-secondary">Редактировать</a>
+                        <button class="delete-btn">Удалить</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Нижнетагильский торгово-экономический колледж</p>
+    </footer>
+</body>
+</html>
